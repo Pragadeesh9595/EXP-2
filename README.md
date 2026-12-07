@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |pragadeesh M | **Reg. No.:** | 212225040309|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |27/10/26 | **Batch / Section:** |26OD2248 |
 
 ---
 
@@ -54,75 +54,30 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 6. After tabulating all the readings, the load is brought to its initial position.
 7. The motor is switched off using DPST switch 1 after bringing all the rheostats to their initial positions.
 
-## CIRCUIT DIAGRAM
+![alt text](image.png)
 
-*[ Insert the circuit diagram here ]*
+Tabulation for Load Test:
 
-**Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
+![alt text](image-1.png)
 
-## SIMULATION USING VIRTUAL LAB (IIT ROORKEE)
+Model graph:
 
-Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee) D.C. machine experiment and paste screenshots showing the circuit, meter readings and plotted characteristics.
+![alt text](image-2.png)
 
-### A. Open circuit test – simulation
+![alt text](image-3.png)
+Calculation: 
 
-*[ Paste the Virtual Lab OCC simulation screenshot here ]*
+Open circuit characteristics
 
-**Figure 2:** Virtual Lab simulation – open circuit test
+![alt text](image-4.png)
 
-### B. Load test – simulation
+  
+Load Characteristics:
 
-*[ Paste the Virtual Lab load test simulation screenshot here ]*
-
-**Figure 3:** Virtual Lab simulation – load test
-
-## TABULATION
-
-### A. Open circuit test
-
-| S. No. | Field current If (A) | Generated EMF Eg (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-
-### B. Load test
-
-| S. No. | Load current IL (A) | Load voltage VL (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-
-## FORMULA
-
-**Eg = VL + Ia Ra**, where **Ia = IL + If**
-
-Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature current (A); IL – load current (A); If – field current (A); Ra – armature resistance (Ω).
-
-## MODEL GRAPH
-
-### A. Open circuit characteristics (If vs Eg)
-
-*[ Paste / draw the OCC graph here ]*
-
-**Figure 4:** Open circuit characteristics
-
-### B. Load characteristics (IL vs VL)
-
-*[ Paste / draw the load characteristics graph here ]*
-
-**Figure 5:** Load characteristics
+![alt text](image-5.png)
+ 
+Result:
+The load test on separately excited generators and to obtain the characteristics was verified.
 
 ## RESULT
 
