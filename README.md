@@ -54,30 +54,37 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 6. After tabulating all the readings, the load is brought to its initial position.
 7. The motor is switched off using DPST switch 1 after bringing all the rheostats to their initial positions.
 
-![alt text](image.png)
+   
+ **Tabulation for Open Circuit Test:**
 
-Tabulation for Load Test:
 
-![alt text](image-1.png)
+<img width="641" height="430" alt="image" src="https://github.com/user-attachments/assets/c58f77a3-46a7-4618-be56-dbd073967fde" />
 
-Model graph:
+**
+Tabulation for Load Test:**
 
-![alt text](image-2.png)
+<img width="635" height="538" alt="image" src="https://github.com/user-attachments/assets/e06d8112-7ea6-46d2-b7f5-b6254d4a187e" />
+**
 
-![alt text](image-3.png)
+Model graph:**
+
+<img width="596" height="273" alt="image" src="https://github.com/user-attachments/assets/effc94cd-cbee-4e27-b761-b5127bbe0652" />
+
+
+<img width="633" height="410" alt="image" src="https://github.com/user-attachments/assets/0a9afa8a-4504-4496-b325-811bec1faeda" />
+**
 Calculation: 
+**
+**Open circuit characteristics
+**
+<img width="616" height="468" alt="image" src="https://github.com/user-attachments/assets/a6170891-c222-44b0-8052-ed3362af2d4b" />
 
-Open circuit characteristics
+**  
+Load Characteristics:**
 
-![alt text](image-4.png)
-
-  
-Load Characteristics:
-
-![alt text](image-5.png)
+<img width="630" height="387" alt="image" src="https://github.com/user-attachments/assets/48e27dd4-11ca-48b8-a7e1-3444ac081729" />
  
-Result:
-The load test on separately excited generators and to obtain the characteristics was verified.
+
 
 ## RESULT
 
