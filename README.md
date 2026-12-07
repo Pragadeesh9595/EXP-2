@@ -73,7 +73,9 @@ Model graph:**
 
 <img width="633" height="410" alt="image" src="https://github.com/user-attachments/assets/0a9afa8a-4504-4496-b325-811bec1faeda" />
 **
-Calculation: 
+**Calculation: **
+
+
 **
 **Open circuit characteristics
 **
